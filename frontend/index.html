@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SecureDoc: Privacy-First AI Reader</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="app-header">
+        <h1>SecureDoc</h1>
+        <p class="subtitle">Privacy-First Offline AI PDF Reader</p>
+      </header>
+
+      <main class="layout">
+        <section class="panel upload-panel">
+          <h2>1. Upload PDF</h2>
+          <form id="upload-form">
+            <label for="pdf-file" class="file-label">
+              <span>Select a PDF</span>
+              <input type="file" id="pdf-file" accept="application/pdf" />
+            </label>
+            <button type="submit" class="primary-btn">Ingest Document</button>
+          </form>
+          <div id="upload-status" class="status"></div>
+
+          <h3>Your documents</h3>
+          <ul id="document-list" class="document-list"></ul>
+        </section>
+
+        <section class="panel chat-panel">
+          <h2>2. Ask Questions</h2>
+          <div id="current-doc" class="current-doc">No document selected</div>
+
+          <div id="chat-window" class="chat-window"></div>
+
+          <form id="chat-form" class="chat-form">
+            <input
+              type="text"
+              id="chat-input"
+              placeholder="Ask a question about the selected PDF..."
+              autocomplete="off"
+            />
+            <button type="submit" class="primary-btn">Ask</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Runs fully offline inside Docker using Ollama + ChromaDB.</span>
+      </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
