@@ -308,5 +308,4 @@ If memory is tight, you can switch to a smaller model in `.env`, e.g. a tinier v
 
 ---
 
-This project is intentionally **simple, explainable, and self‑contained**, making it ideal for a college viva or demo on privacy‑preserving, offline AI systems. Feel free to extend it with features like user accounts, tagging, or OCR, but the core RAG pipeline is already fully implemented end‑to‑end. 
 
